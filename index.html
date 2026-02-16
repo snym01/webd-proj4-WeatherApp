@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <div class="searchbar">
+        <input type="text" id="search" placeholder="Enter City Name">
+        <button class="searchbutton">Search</button>
+    </div>
+    <p id="error"></p>
+    <div class="weathercard hidden">
+        <p class="datetime" id="datetime"></p>
+        <h1 id="cityname"></h1>
+
+        <div class="main-weather">
+            <img src="" id="icon">
+            <div class="temperature">
+                <span id="temp"></span>°C
+            </div>
+            <p class="feels-like" id="feels"></p>
+        </div>
+
+        <p class="condition" id="weather"></p>
+
+        <div class="details">
+            <div>
+                <span>Humidity</span>
+                <p id="humidity"></p>
+            </div>
+            <div>
+                <span>Wind</span>
+                <p id="wind"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+
+</html>
